@@ -101,7 +101,7 @@ Each release package includes the `JetPack` background tray agent (`jetpack-daem
 JetPack ships first-class AI-Agent DX tooling across Claude Code, Cursor, Windsurf, and OpenClaw:
 
 - **LLM-Ready Docs (`llms.txt` & `llms-full.txt`)**: Point Cursor `@Docs` or your coding agent to `https://jetpack-desktop.github.io/llms-full.txt` (or the index at `https://jetpack-desktop.github.io/llms.txt`).
-- **AI Project Scaffolding (`jetpack init`)**: Run `jetpack init ./my-app --template fullstack` (or `jetpack-daemon --init-app ./my-app`) to generate `AGENTS.md`, regular-file `CLAUDE.md`, `.cursor/rules/jetpack.mdc`, and `.agents/skills/{create-jetpack-worker,add-binary-opcode,debug-pairing}/SKILL.md`.
+- **AI Project Scaffolding (`jetpack init`)**: Run `jetpack init ./my-app --template fullstack` (or `jetpack-daemon --init-app ./my-app`) to generate two-environment manifests (`app.toml` + `app.dev.toml`, `.env.*`), unified `package.json` `npm` scripts, `locales/en.json`, `AGENTS.md`, regular-file `CLAUDE.md`, `.cursor/rules/jetpack.mdc`, and `.agents/skills/{create-jetpack-worker,add-binary-opcode,add-translations,debug-pairing}/SKILL.md`, plus `jetpack env` and `jetpack i18n` CLI commands.
 - **Built-In Local MCP Server (`jetpack mcp`)**: Connect the bundled `jetpack` binary over `stdio` to expose `search_docs`, `get_daemon_status`, `read_worker_logs`, `validate_manifest`, and `scaffold_app`:
   - **macOS**: `"command": "/Applications/JetPack.app/Contents/MacOS/jetpack", "args": ["mcp"]`
   - **Windows**: `"command": "C:\\Users\\<you>\\AppData\\Local\\JetPack\\jetpack.exe", "args": ["mcp"]`
@@ -112,15 +112,23 @@ JetPack ships first-class AI-Agent DX tooling across Claude Code, Cursor, Windsu
 
 ## Documentation
 
-Full platform, security, and SDK documentation is included in the [`docs/`](./docs/index.md) directory (with a prebuilt static VitePress site under `docs/.vitepress/dist/`):
+Full platform, security, and SDK documentation is included in the [`docs/`](./index.md) directory (with a prebuilt static VitePress site under `docs/.vitepress/dist/`):
 
-- [Documentation Home](./docs/index.md)
-- [Introduction & Philosophy](./docs/guide/introduction.md)
-- [Architecture & User Space Layout](./docs/guide/architecture.md)
-- [AI Agents & MCP Integration](./docs/guide/ai-agents.md)
-- [Security Overview & Threat Model](./docs/security/overview.md)
-- [OS Kernel Sandboxing](./docs/security/os-sandboxing.md)
-- [Frontend SDK Quickstart (@jetpack-desktop/client)](./docs/sdk/frontend/quickstart.md)
-- [Python Worker SDK](./docs/sdk/worker/python-sdk.md)
-- [App Manifest Reference (app.toml)](./docs/publishing/manifest-reference.md)
-- [CLI Tools Reference](./docs/publishing/cli-tools.md)
+- [Documentation Home](./index.md)
+- [Introduction & Philosophy](./guide/introduction.md)
+- [Architecture & User Space Layout](./guide/architecture.md)
+- [Getting Started](./guide/getting-started.md)
+- [Translations & Internationalization (i18n)](./guide/translations.md)
+- [AI Agents & MCP Integration](./guide/ai-agents.md)
+- [Security Overview & Threat Model](./security/overview.md)
+- [OS Kernel Sandboxing](./security/os-sandboxing.md)
+- [Signed Catalog & Anti-Spoofing](./security/signed-catalog.md)
+- [Frontend SDK Quickstart (@jetpack-desktop/client)](./sdk/frontend/quickstart.md)
+- [Frontend API Reference](./sdk/frontend/api-reference.md)
+- [Binary Framing Protocol](./sdk/frontend/binary-framing.md)
+- [Python Worker SDK](./sdk/worker/python-sdk.md)
+- [App Manifest Reference (app.toml)](./publishing/manifest-reference.md)
+- [CLI Tools Reference](./publishing/cli-tools.md)
+- [SDK Publishing (NPM & PyPI)](./publishing/sdk-publishing.md)
+- [Store Submission & Catalog Signing](./publishing/store-submission.md)
+- [GitHub Actions Publishing to GHCR](./publishing/ghcr-workflow.md)
