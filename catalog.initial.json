@@ -1,0 +1,178 @@
+{
+  "version": 5,
+  "generated_at": "2026-12-03T00:00:00Z",
+  "apps": [
+    {
+      "app_id": "io.jetpack.media-converter",
+      "name": "FFmpeg Media Converter",
+      "description": "Convert videos and extract studio audio locally with hardware-accelerated Apple VideoToolbox or NVIDIA NVENC.",
+      "category": "Media",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"2.18\" ry=\"2.18\"/><line x1=\"7\" y1=\"2\" x2=\"7\" y2=\"22\"/><line x1=\"17\" y1=\"2\" x2=\"17\" y2=\"22\"/><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"/></svg>",
+      "oci_reference": "ghcr.io/jetpack/media-converter:0.1.0",
+      "manifest_sha256": "sha256:6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+      "min_vram_mb": 512,
+      "supported_platforms": [
+        "darwin/arm64",
+        "windows/amd64",
+        "linux/amd64"
+      ],
+      "accelerators": [
+        "Metal",
+        "NvmlCuda",
+        "Vulkan",
+        "Dx12",
+        "Cpu"
+      ],
+      "allowed_origins": [
+        "https://studio.jetpack.io",
+        "https://media.jetpack.io"
+      ],
+      "version": "0.1.0",
+      "min_ram_gb": 0.5,
+      "requires_volumes": true,
+      "coming_soon": false
+    },
+    {
+      "app_id": "io.jetpack.whisper-studio",
+      "name": "Whisper Audio Studio",
+      "description": "Private, offline speech-to-text transcription and subtitle generation powered by your local GPU.",
+      "category": "AI Audio",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z\"/><path d=\"M19 10v2a7 7 0 0 1-14 0v-2\"/><line x1=\"12\" y1=\"19\" x2=\"12\" y2=\"23\"/><line x1=\"8\" y1=\"23\" x2=\"16\" y2=\"23\"/></svg>",
+      "oci_reference": "ghcr.io/jetpack/whisper-studio:1.2.0",
+      "manifest_sha256": "sha256:d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+      "min_vram_mb": 2048,
+      "supported_platforms": [
+        "darwin/arm64",
+        "windows/amd64",
+        "linux/amd64"
+      ],
+      "accelerators": [
+        "Metal",
+        "NvmlCuda",
+        "Vulkan"
+      ],
+      "allowed_origins": [
+        "https://studio.jetpack.io",
+        "https://whisper.jetpack.io"
+      ],
+      "version": "1.2.0",
+      "min_ram_gb": 4.0,
+      "requires_volumes": true,
+      "coming_soon": true
+    },
+    {
+      "app_id": "io.jetpack.flux-pro-studio",
+      "name": "Flux Studio XL",
+      "description": "High-precision local image synthesis model requiring dedicated high-capacity GPU memory.",
+      "category": "AI Vision",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3z\"/></svg>",
+      "oci_reference": "ghcr.io/jetpack/flux-pro-studio:1.0.0",
+      "manifest_sha256": "sha256:4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+      "min_vram_mb": 24576,
+      "supported_platforms": [
+        "darwin/arm64",
+        "windows/amd64",
+        "linux/amd64"
+      ],
+      "accelerators": [
+        "Metal",
+        "NvmlCuda"
+      ],
+      "allowed_origins": [
+        "https://studio.jetpack.io",
+        "https://flux.jetpack.io"
+      ],
+      "version": "1.0.0",
+      "min_ram_gb": 16.0,
+      "requires_volumes": true,
+      "coming_soon": true
+    },
+    {
+      "app_id": "dev.codingbro.ai-photo-studio",
+      "name": "JetPack: AI Photo Studio",
+      "description": "Autonomous local AI Photo Studio: Real-ESRGAN upscale, detail enhance, AI object removal, background removal, portrait blur, color correction, format conversion, and non-destructive batch pipeline.",
+      "category": "Media",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
+      "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.2.0",
+      "manifest_sha256": "sha256:d306cba95f83f449454d4e20f1ff06165964c5a481306098496fb12bd01bc305",
+      "min_vram_mb": 0,
+      "supported_platforms": [
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "accelerators": [
+        "Metal",
+        "NvmlCuda",
+        "Cpu"
+      ],
+      "allowed_origins": [
+        "https://jetpack-ai-photo-studio.vercel.app"
+      ],
+      "launch_url": "https://jetpack-ai-photo-studio.vercel.app",
+      "poster_url": "https://jetpack-ai-photo-studio.vercel.app/poster.webp",
+      "version": "0.2.0",
+      "min_ram_gb": 2.0,
+      "requires_volumes": false,
+      "coming_soon": false,
+      "install_size_bytes": 1357893,
+      "platform_install_sizes": {
+        "darwin/arm64": 1357893,
+        "linux/amd64": 1357893,
+        "windows/amd64": 1357893
+      },
+      "install_size_approximate": true,
+      "models": [
+        {
+          "id": "big_lama",
+          "name": "LaMa Inpainting (big-lama)",
+          "size_bytes": 205803670,
+          "approximate": false,
+          "source": "https://github.com/enesmsahin/simple-lama-inpainting/releases/download/v0.1.0/big-lama.pt",
+          "trigger": "on_feature"
+        },
+        {
+          "id": "isnet_general_use",
+          "name": "ISNet General Use (rembg)",
+          "size_bytes": 178648008,
+          "approximate": true,
+          "source": "https://github.com/danielgatis/rembg/releases/download/v0.0.0/isnet-general-use.onnx",
+          "trigger": "on_feature"
+        },
+        {
+          "id": "realesrgan_x2plus",
+          "name": "RealESRGAN x2plus",
+          "size_bytes": 67061725,
+          "approximate": false,
+          "source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth",
+          "trigger": "on_feature"
+        },
+        {
+          "id": "realesrgan_x4plus",
+          "name": "RealESRGAN x4plus",
+          "size_bytes": 67040989,
+          "approximate": false,
+          "source": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+          "trigger": "on_feature"
+        },
+        {
+          "id": "skindiff_enhance_1x",
+          "name": "1x ITF SkinDiffDetail Lite",
+          "size_bytes": 20099337,
+          "approximate": false,
+          "source": "https://huggingface.co/uwg/upscaler/resolve/main/ESRGAN/1x-ITF-SkinDiffDetail-Lite-v1.pth",
+          "trigger": "on_feature"
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.1.0",
+          "manifest_sha256": "sha256:f8f8b4391c23c01d2ca16056f01b47fc592e67a2331c1a8362c0bd6550f6659d",
+          "published_at": "2026-11-20T00:00:00Z",
+          "release_notes": "Initial public release of AI Photo Studio."
+        }
+      ]
+    }
+  ]
+}
