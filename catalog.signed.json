@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "generated_at": "2026-12-03T14:36:52Z",
+  "version": 8,
+  "generated_at": "2026-12-03T15:21:31Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -93,8 +93,8 @@
       "description": "Autonomous local AI Photo Studio: Real-ESRGAN upscale, detail enhance, background removal, portrait blur, resize, and non-destructive batch pipeline.",
       "category": "Utilities",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
-      "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.3.1",
-      "manifest_sha256": "sha256:b7cee837eff878ff1f4df87090228a6dec2c0eef85c33b6c14a410a95c175f44",
+      "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.3.2",
+      "manifest_sha256": "sha256:474bf56984bca7cd71796f23204596439acb94e6de59902e338dee048d14e181",
       "min_vram_mb": 0,
       "supported_platforms": [
         "darwin/arm64",
@@ -107,13 +107,20 @@
         "Cpu"
       ],
       "allowed_origins": [
-        "https://app.example.com"
+        "https://jetpack-ai-photo-studio.vercel.app"
       ],
-      "version": "0.3.1",
+      "launch_url": "https://jetpack-ai-photo-studio.vercel.app",
+      "poster_url": "https://jetpack-ai-photo-studio.vercel.app/poster.webp",
+      "version": "0.3.2",
       "min_ram_gb": 2.0,
       "requires_volumes": false,
       "coming_soon": false,
       "install_size_bytes": 5405900,
+      "platform_install_sizes": {
+        "darwin/arm64": 1337461,
+        "linux/amd64": 1337461,
+        "windows/amd64": 1337461
+      },
       "install_size_approximate": true,
       "models": [
         {
@@ -159,6 +166,12 @@
       ],
       "versions": [
         {
+          "version": "0.3.2",
+          "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.3.2",
+          "manifest_sha256": "sha256:474bf56984bca7cd71796f23204596439acb94e6de59902e338dee048d14e181",
+          "published_at": "2026-12-03T00:00:00Z"
+        },
+        {
           "version": "0.3.1",
           "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.3.1",
           "manifest_sha256": "sha256:b7cee837eff878ff1f4df87090228a6dec2c0eef85c33b6c14a410a95c175f44",
@@ -173,5 +186,5 @@
       ]
     }
   ],
-  "ed25519_signature": "5535854b0af18f1e847954415ba2cfa54969637c161bcc4dc8c23f3983cc35f51441260298051aa0aa49719f2a6433142961e5959045d6c1e7040ba60c39cd08"
+  "ed25519_signature": "b5a7cdcd99795c43a822ffd9f59e8d67e69ee4d3a1d7be8d62fe9ec0005f3036b37d183476cc705b741ef666d0e521545363ce4740607487ce4097e6196a820a"
 }
