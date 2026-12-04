@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "generated_at": "2026-12-03T15:21:31Z",
+  "version": 9,
+  "generated_at": "2026-12-04T18:40:21Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -231,5 +231,5 @@
       ]
     }
   ],
-  "ed25519_signature": "e1a48ffd35b9d39ab9e641eb7fb1ef9c290f4e0beba89ece4e18d9cd5e46d05a7da8978feb190c3e27e8bf195ae8b870ccd4176a6f3c99b9ec42c54b21f8ce02"
+  "ed25519_signature": "f4af98a5d76f84171b698732ec14929b375b6c957988c35e5a59373ccb77b65eb3e79d96bc24cca8a99115f9ea29223a1e48027a6b15f6c76bd2ca041517040c"
 }
