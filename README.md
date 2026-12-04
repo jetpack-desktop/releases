@@ -49,7 +49,7 @@ Before extracting or running any downloaded file, verify its SHA-256 checksum ag
 
 ## Installation & Quick Start
 
-Each release package includes the `JetPack` background tray agent (`jetpack-daemon`) with the embedded **Control Center** UI, the `jetpack` developer CLI & local MCP server (`jetpack mcp`), and a lightweight starter app (`examples/ffmpeg-media-converter`). Additional apps can be pulled on demand from the signed App Store inside Control Center.
+Each release package includes the `JetPack` background tray agent (`jetpack-daemon`) with the embedded **Control Center** UI and the `jetpack` developer CLI & local MCP server (`jetpack mcp`). Applications are installed on demand from the signed **App Store** inside Control Center or locally during development via `jetpack install-local`.
 
 ### macOS (`darwin/arm64`)
 1. Open `JetPack-macos-arm64.dmg` (or unzip `JetPack-macos-arm64.app.zip`) and drag `JetPack.app` into `/Applications` or `~/Applications`.
