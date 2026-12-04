@@ -1,6 +1,6 @@
 {
-  "version": 9,
-  "generated_at": "2026-12-04T18:40:21Z",
+  "version": 10,
+  "generated_at": "2026-12-04T18:53:23Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -93,8 +93,8 @@
       "description": "Autonomous local AI Photo Studio: Real-ESRGAN upscale, detail enhance, background removal, portrait blur, resize, and non-destructive batch pipeline.",
       "category": "Utilities",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
-      "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.4.0",
-      "manifest_sha256": "sha256:2c7de708b7744fa4b2e103522f73d6afc9bbabc250f1a368a2f375552c1cfc26",
+      "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.4.1",
+      "manifest_sha256": "sha256:e4ec0537b2cb1341f50c8f76066423eb8233259b9634a421c17dfc850b08cdf4",
       "min_vram_mb": 0,
       "supported_platforms": [
         "darwin/arm64",
@@ -111,15 +111,15 @@
       ],
       "launch_url": "https://jetpack-ai-photo-studio.vercel.app",
       "poster_url": "https://jetpack-ai-photo-studio.vercel.app/poster.webp",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "min_ram_gb": 4.0,
       "requires_volumes": false,
       "coming_soon": false,
-      "install_size_bytes": 28534568,
+      "install_size_bytes": 28533597,
       "platform_install_sizes": {
-        "darwin/arm64": 28534568,
-        "linux/amd64": 28534568,
-        "windows/amd64": 28534568
+        "darwin/arm64": 28533597,
+        "linux/amd64": 28533597,
+        "windows/amd64": 28533597
       },
       "install_size_approximate": true,
       "models": [
@@ -216,20 +216,19 @@
           "published_at": "2026-12-03T00:00:00Z"
         },
         {
-          "version": "0.4.0",
-          "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.4.0",
-          "manifest_sha256": "sha256:2c7de708b7744fa4b2e103522f73d6afc9bbabc250f1a368a2f375552c1cfc26",
-          "published_at": "2026-12-04T18:33:01Z",
-          "install_size_bytes": 28534568,
+          "version": "0.4.1",
+          "oci_reference": "ghcr.io/san4ezy/ai-photo-studio:0.4.1",
+          "manifest_sha256": "sha256:e4ec0537b2cb1341f50c8f76066423eb8233259b9634a421c17dfc850b08cdf4",
+          "install_size_bytes": 28533597,
           "platform_install_sizes": {
-            "darwin/arm64": 28534568,
-            "linux/amd64": 28534568,
-            "windows/amd64": 28534568
+            "darwin/arm64": 28533597,
+            "linux/amd64": 28533597,
+            "windows/amd64": 28533597
           },
           "install_size_approximate": true
         }
       ]
     }
   ],
-  "ed25519_signature": "f4af98a5d76f84171b698732ec14929b375b6c957988c35e5a59373ccb77b65eb3e79d96bc24cca8a99115f9ea29223a1e48027a6b15f6c76bd2ca041517040c"
+  "ed25519_signature": "6044b0dd7434a0eec837cf401e9e2cda5d58b9cfb1393c26b6aef038e92be5f69d0cf3c897284459007ac8f36045f9201e50fe783fb7f22176bf2f23099f600a"
 }
