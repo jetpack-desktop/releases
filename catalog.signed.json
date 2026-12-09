@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "generated_at": "2026-12-08T08:38:48Z",
+  "version": 13,
+  "generated_at": "2026-12-09T09:28:05Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -31,6 +31,55 @@
       "min_ram_gb": 0.5,
       "requires_volumes": true,
       "coming_soon": false
+    },
+    {
+      "app_id": "dev.codingbro.converter",
+      "name": "Media & Docs Studio",
+      "description": "Local media and document converter powered by native FFmpeg and Python inside JetPack",
+      "category": "Utilities",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
+      "oci_reference": "ghcr.io/san4ezy/converter:0.1.2",
+      "manifest_sha256": "sha256:0430649ab40e9b8b9b2eda5856cf7eb4ad621b8b6e55e758171f79639791ac9b",
+      "min_vram_mb": 0,
+      "supported_platforms": [
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "accelerators": [
+        "Cpu"
+      ],
+      "allowed_origins": [
+        "https://f2f.codingbro.dev"
+      ],
+      "launch_url": "https://f2f.codingbro.dev",
+      "poster_url": "https://f2f.codingbro.dev/poster.webp",
+      "version": "0.1.2",
+      "min_ram_gb": 0.5,
+      "requires_volumes": true,
+      "coming_soon": false,
+      "install_size_bytes": 2188635,
+      "platform_install_sizes": {
+        "darwin/arm64": 2188635,
+        "linux/amd64": 2188635,
+        "windows/amd64": 2188635
+      },
+      "install_size_approximate": true,
+      "versions": [
+        {
+          "version": "0.1.2",
+          "oci_reference": "ghcr.io/san4ezy/converter:0.1.2",
+          "manifest_sha256": "sha256:0430649ab40e9b8b9b2eda5856cf7eb4ad621b8b6e55e758171f79639791ac9b",
+          "published_at": "2026-12-09T08:21:09Z",
+          "install_size_bytes": 2188635,
+          "platform_install_sizes": {
+            "darwin/arm64": 2188635,
+            "linux/amd64": 2188635,
+            "windows/amd64": 2188635
+          },
+          "install_size_approximate": true
+        }
+      ]
     },
     {
       "app_id": "io.jetpack.whisper-studio",
@@ -269,5 +318,5 @@
       ]
     }
   ],
-  "ed25519_signature": "9210b44b3c927191dcd51d2681ab0c7a7721f283047801a3ba5681dcd8b6604543ccde64ce054472202d3035aab239063adfa7cba278c8c8838b15a901114a01"
+  "ed25519_signature": "bf3a95cb0ff18ea800a62ab8cd2759c797b6daecb4b0ae256e03b48261aeb4179de4189daddfbb094e493a99cdfbec4d224ca5d3d9b76422a6d1577d33d06402"
 }
