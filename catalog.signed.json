@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "generated_at": "2026-12-14T13:12:30Z",
+  "version": 17,
+  "generated_at": "2026-12-14T14:20:47Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -349,8 +349,8 @@
       "description": "Local multilingual voice studio with VoiceToText, TextToVoice, CloneVoice, and TranslateVoice",
       "category": "Utilities",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
-      "oci_reference": "ghcr.io/san4ezy/my-voice:0.1.1",
-      "manifest_sha256": "sha256:f723081454d7a4e0d3546b6ba760bef23930936caf82cff905991fdd537ebc49",
+      "oci_reference": "ghcr.io/san4ezy/my-voice:0.1.2",
+      "manifest_sha256": "sha256:5d2aceaffc7d23810baa95988704427f9763a158f71739c845bea7dbf02e5ec6",
       "min_vram_mb": 0,
       "supported_platforms": [
         "darwin/arm64",
@@ -367,15 +367,15 @@
       ],
       "launch_url": "https://my-voice.codingbro.dev",
       "poster_url": "https://my-voice.codingbro.dev/poster.webp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "min_ram_gb": 4.0,
       "requires_volumes": true,
       "coming_soon": false,
-      "install_size_bytes": 1121514,
+      "install_size_bytes": 1121506,
       "platform_install_sizes": {
-        "darwin/arm64": 1121514,
-        "linux/amd64": 1121514,
-        "windows/amd64": 1121514
+        "darwin/arm64": 1121506,
+        "linux/amd64": 1121506,
+        "windows/amd64": 1121506
       },
       "install_size_approximate": true,
       "models": [
@@ -425,9 +425,22 @@
             "windows/amd64": 1121514
           },
           "install_size_approximate": true
+        },
+        {
+          "version": "0.1.2",
+          "oci_reference": "ghcr.io/san4ezy/my-voice:0.1.2",
+          "manifest_sha256": "sha256:5d2aceaffc7d23810baa95988704427f9763a158f71739c845bea7dbf02e5ec6",
+          "published_at": "2026-12-14T14:19:52Z",
+          "install_size_bytes": 1121506,
+          "platform_install_sizes": {
+            "darwin/arm64": 1121506,
+            "linux/amd64": 1121506,
+            "windows/amd64": 1121506
+          },
+          "install_size_approximate": true
         }
       ]
     }
   ],
-  "ed25519_signature": "16d35ad106ba1e218665f9f92d6742d5a0f31a2c28fabfafc202920a92436788d1d9717e5a8d9a219f37b2e33cafeac90791216680aa513bbb4621a74f36670a"
+  "ed25519_signature": "bdaf456730ff079993b758b39b7a4064a1aa23159ad7c6191ee9096efe8ed4abfd872ccc30b4692c2138b0d8e7781b9eb01f3b2acd1da50882afd82956dea209"
 }
