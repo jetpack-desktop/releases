@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "generated_at": "2026-12-09T10:43:42Z",
+  "version": 16,
+  "generated_at": "2026-12-14T13:12:30Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -342,7 +342,92 @@
           "install_size_approximate": true
         }
       ]
+    },
+    {
+      "app_id": "dev.codingbro.my-voice",
+      "name": "My Voice",
+      "description": "Local multilingual voice studio with VoiceToText, TextToVoice, CloneVoice, and TranslateVoice",
+      "category": "Utilities",
+      "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
+      "oci_reference": "ghcr.io/san4ezy/my-voice:0.1.1",
+      "manifest_sha256": "sha256:f723081454d7a4e0d3546b6ba760bef23930936caf82cff905991fdd537ebc49",
+      "min_vram_mb": 0,
+      "supported_platforms": [
+        "darwin/arm64",
+        "linux/amd64",
+        "windows/amd64"
+      ],
+      "accelerators": [
+        "Metal",
+        "NvmlCuda",
+        "Cpu"
+      ],
+      "allowed_origins": [
+        "https://my-voice.codingbro.dev"
+      ],
+      "launch_url": "https://my-voice.codingbro.dev",
+      "poster_url": "https://my-voice.codingbro.dev/poster.webp",
+      "version": "0.1.1",
+      "min_ram_gb": 4.0,
+      "requires_volumes": true,
+      "coming_soon": false,
+      "install_size_bytes": 1121514,
+      "platform_install_sizes": {
+        "darwin/arm64": 1121514,
+        "linux/amd64": 1121514,
+        "windows/amd64": 1121514
+      },
+      "install_size_approximate": true,
+      "models": [
+        {
+          "id": "faster_whisper_large_v3_turbo",
+          "name": "Faster-Whisper Large v3 Turbo (Multilingual STT)",
+          "size_bytes": 1620000000,
+          "approximate": true,
+          "source": "https://huggingface.co/dropbox-dash/faster-whisper-large-v3-turbo",
+          "trigger": "on_first_use"
+        },
+        {
+          "id": "hdemucs_high_musdb_plus",
+          "name": "HDemucs High MUSDB+ (Vocal & 4-Stem AI Separation)",
+          "size_bytes": 335000000,
+          "approximate": true,
+          "source": "https://download.pytorch.org/torchaudio/models/hdemucs_high_trained.pt",
+          "trigger": "on_first_use"
+        },
+        {
+          "id": "nllb_200_distilled_600m",
+          "name": "NLLB-200 Distilled 600M (Multilingual Translation)",
+          "size_bytes": 1350000000,
+          "approximate": true,
+          "source": "https://huggingface.co/facebook/nllb-200-distilled-600M",
+          "trigger": "on_first_use"
+        },
+        {
+          "id": "omnivoice",
+          "name": "OmniVoice 0.6B (Multilingual TTS & Voice Cloning)",
+          "size_bytes": 1550000000,
+          "approximate": true,
+          "source": "https://huggingface.co/k2-fsa/OmniVoice",
+          "trigger": "on_first_use"
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "oci_reference": "ghcr.io/san4ezy/my-voice:0.1.1",
+          "manifest_sha256": "sha256:f723081454d7a4e0d3546b6ba760bef23930936caf82cff905991fdd537ebc49",
+          "published_at": "2026-12-14T12:58:34Z",
+          "install_size_bytes": 1121514,
+          "platform_install_sizes": {
+            "darwin/arm64": 1121514,
+            "linux/amd64": 1121514,
+            "windows/amd64": 1121514
+          },
+          "install_size_approximate": true
+        }
+      ]
     }
   ],
-  "ed25519_signature": "38e6e379d1f21b33c4841ebb5a4333771755ab6ce0f5ddb89c7949161ef069af220c4b9a65ff39c149067c5de65731c7a26b1eed61e74c959656d8336901510b"
+  "ed25519_signature": "16d35ad106ba1e218665f9f92d6742d5a0f31a2c28fabfafc202920a92436788d1d9717e5a8d9a219f37b2e33cafeac90791216680aa513bbb4621a74f36670a"
 }
