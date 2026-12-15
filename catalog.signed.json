@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "generated_at": "2026-12-15T19:11:00Z",
+  "version": 19,
+  "generated_at": "2026-12-15T19:18:39Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -38,8 +38,8 @@
       "description": "Local media and document converter powered by native FFmpeg and Python inside JetPack",
       "category": "Utilities",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
-      "oci_reference": "ghcr.io/san4ezy/converter:0.2.1",
-      "manifest_sha256": "sha256:32d5ba5734535a8c5d3adcfb30c251e8beff0da8bdc0c5b90493119918d98f91",
+      "oci_reference": "ghcr.io/san4ezy/converter:0.2.2",
+      "manifest_sha256": "sha256:000c08a5efa39f1497028cac5230712e54693462b6b66f3a2c7e4a5bcba3ef23",
       "min_vram_mb": 0,
       "supported_platforms": [
         "darwin/arm64",
@@ -54,7 +54,7 @@
       ],
       "launch_url": "https://f2f.codingbro.dev",
       "poster_url": "https://f2f.codingbro.dev/poster.webp",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "min_ram_gb": 0.5,
       "requires_volumes": true,
       "coming_soon": false,
@@ -136,6 +136,19 @@
           "oci_reference": "ghcr.io/san4ezy/converter:0.2.1",
           "manifest_sha256": "sha256:32d5ba5734535a8c5d3adcfb30c251e8beff0da8bdc0c5b90493119918d98f91",
           "published_at": "2026-12-15T19:06:17Z",
+          "install_size_bytes": 2346848,
+          "platform_install_sizes": {
+            "darwin/arm64": 2346848,
+            "linux/amd64": 2346848,
+            "windows/amd64": 2346848
+          },
+          "install_size_approximate": true
+        },
+        {
+          "version": "0.2.2",
+          "oci_reference": "ghcr.io/san4ezy/converter:0.2.2",
+          "manifest_sha256": "sha256:000c08a5efa39f1497028cac5230712e54693462b6b66f3a2c7e4a5bcba3ef23",
+          "published_at": "2026-12-15T19:17:34Z",
           "install_size_bytes": 2346848,
           "platform_install_sizes": {
             "darwin/arm64": 2346848,
@@ -481,5 +494,5 @@
       ]
     }
   ],
-  "ed25519_signature": "13f874c100aeae5fcbb4936fb9bb5188c07218996a4b9c71101fb0990bbe18a2b4ffe51993da4d60d041a022f21063216bcbcd3a53b9953c5069cac48a2da402"
+  "ed25519_signature": "92f49c8175b57535da93a47f4f3708978d503e6337f4a2834797729f9388736e088bb91e01778d021adfab75040421ab5f0a148740fb60d40c2fc736ca765d03"
 }
