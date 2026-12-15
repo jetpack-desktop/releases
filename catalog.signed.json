@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "generated_at": "2026-12-14T14:20:47Z",
+  "version": 18,
+  "generated_at": "2026-12-15T19:11:00Z",
   "apps": [
     {
       "app_id": "io.jetpack.media-converter",
@@ -34,12 +34,12 @@
     },
     {
       "app_id": "dev.codingbro.converter",
-      "name": "Media & Docs Studio",
+      "name": "Universal Converter",
       "description": "Local media and document converter powered by native FFmpeg and Python inside JetPack",
       "category": "Utilities",
       "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M9 9h6v6H9z\"/></svg>",
-      "oci_reference": "ghcr.io/san4ezy/converter:0.1.4",
-      "manifest_sha256": "sha256:d6f8bf84f51d7ce22c8d91ce8fd9e9cee987ae021e8d6fa2b8f921b025eea4d8",
+      "oci_reference": "ghcr.io/san4ezy/converter:0.2.1",
+      "manifest_sha256": "sha256:32d5ba5734535a8c5d3adcfb30c251e8beff0da8bdc0c5b90493119918d98f91",
       "min_vram_mb": 0,
       "supported_platforms": [
         "darwin/arm64",
@@ -54,15 +54,15 @@
       ],
       "launch_url": "https://f2f.codingbro.dev",
       "poster_url": "https://f2f.codingbro.dev/poster.webp",
-      "version": "0.1.4",
+      "version": "0.2.1",
       "min_ram_gb": 0.5,
       "requires_volumes": true,
       "coming_soon": false,
-      "install_size_bytes": 2300508,
+      "install_size_bytes": 2346848,
       "platform_install_sizes": {
-        "darwin/arm64": 2300508,
-        "linux/amd64": 2300508,
-        "windows/amd64": 2300508
+        "darwin/arm64": 2346848,
+        "linux/amd64": 2346848,
+        "windows/amd64": 2346848
       },
       "install_size_approximate": true,
       "versions": [
@@ -102,6 +102,45 @@
             "darwin/arm64": 2300508,
             "linux/amd64": 2300508,
             "windows/amd64": 2300508
+          },
+          "install_size_approximate": true
+        },
+        {
+          "version": "0.1.5",
+          "oci_reference": "ghcr.io/san4ezy/converter:0.1.5",
+          "manifest_sha256": "sha256:270d5f794e5644377ccf66a55a31a7999ef560f7bc049a619eda13516f8511cf",
+          "published_at": "2026-12-15T18:58:34Z",
+          "install_size_bytes": 2346848,
+          "platform_install_sizes": {
+            "darwin/arm64": 2346848,
+            "linux/amd64": 2346848,
+            "windows/amd64": 2346848
+          },
+          "install_size_approximate": true
+        },
+        {
+          "version": "0.1.6",
+          "oci_reference": "ghcr.io/san4ezy/converter:0.1.6",
+          "manifest_sha256": "sha256:4e7d66fd954fe2d3d9e6665e163646cf32847cb5eefd01a605a0026a8842950a",
+          "published_at": "2026-12-15T19:01:25Z",
+          "install_size_bytes": 2346846,
+          "platform_install_sizes": {
+            "darwin/arm64": 2346846,
+            "linux/amd64": 2346846,
+            "windows/amd64": 2346846
+          },
+          "install_size_approximate": true
+        },
+        {
+          "version": "0.2.1",
+          "oci_reference": "ghcr.io/san4ezy/converter:0.2.1",
+          "manifest_sha256": "sha256:32d5ba5734535a8c5d3adcfb30c251e8beff0da8bdc0c5b90493119918d98f91",
+          "published_at": "2026-12-15T19:06:17Z",
+          "install_size_bytes": 2346848,
+          "platform_install_sizes": {
+            "darwin/arm64": 2346848,
+            "linux/amd64": 2346848,
+            "windows/amd64": 2346848
           },
           "install_size_approximate": true
         }
@@ -442,5 +481,5 @@
       ]
     }
   ],
-  "ed25519_signature": "bdaf456730ff079993b758b39b7a4064a1aa23159ad7c6191ee9096efe8ed4abfd872ccc30b4692c2138b0d8e7781b9eb01f3b2acd1da50882afd82956dea209"
+  "ed25519_signature": "13f874c100aeae5fcbb4936fb9bb5188c07218996a4b9c71101fb0990bbe18a2b4ffe51993da4d60d041a022f21063216bcbcd3a53b9953c5069cac48a2da402"
 }
